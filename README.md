@@ -1,6 +1,6 @@
 # Codeforge
 
-I'm Asad Abbas, and Codeforge is the name I work under. I make AI-built web apps safe to launch. If you built something with Lovable, Cursor or Bolt and real users are next, I check who can see and change what, fix what is broken, and leave you with tests that prove it.
+I make AI-built web apps safe to launch. If you built something with Lovable, Cursor or Bolt and real users are next, I check who can see and change what, fix what is broken, and leave you with tests that prove it.
 
 I work with **Next.js, React, TypeScript, Node.js, Supabase and Postgres** from Pakistan (UTC+5).
 
