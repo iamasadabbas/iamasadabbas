@@ -6,7 +6,7 @@ I work with **Next.js, React, TypeScript, Node.js, Supabase and Postgres** from 
 
 ## Selected work
 
-**[saas-starter](https://github.com/iamasadabbas/saas-starter)**: teams, roles and invitations with Next.js and Supabase. The database enforces every rule, and 19 tests sign in as different people and try to break in.
+**[saas-starter](https://github.com/iamasadabbas/saas-starter)**: teams, roles and invitations with Next.js and Supabase. The database enforces every rule, and 19 tests sign in as different people and try to break in. [Live demo](https://saas-starter-gray.vercel.app).
 
 **[task-server](https://github.com/iamasadabbas/task-server)**: a project management API with three roles. I reviewed my own first version and found that anyone could sign up as an admin. The README explains each hole, the fix and the test that covers it.
 
