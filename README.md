@@ -12,7 +12,7 @@ I work with **Next.js, React, TypeScript, Node.js, Supabase and Postgres** from 
 
 **[client](https://github.com/iamasadabbas/client)**: the React and TypeScript dashboard for that API, with different screens for admins, moderators and users.
 
-**[cardetailing](https://github.com/iamasadabbas/cardetailing)**: a concept marketing site for a car detailing studio, built with Next.js 16 and Tailwind CSS.
+**[cardetailing](https://github.com/iamasadabbas/cardetailing)**: a concept marketing site for a car detailing studio, built with Next.js 16 and Tailwind CSS. [See it live](https://cardetailingservice.vercel.app/).
 
 ## What I can help with
 
